@@ -4,14 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pykit"
-version = "1.0.0"
+version = "1.1.0"
 description = "Zero-dependency Python library of data structures, algorithms, and utilities."
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [
-    {name = "DivyanshuCSE-13", email = "divyanshumartinian23@gmail.com"}
+    {name = "DivyanshuCSE-14", email = "divyanshu230716@gmail.com"}
 ]
 
 [project.urls]
-Repository = "https://github.com/DivyanshuCSE-13/project1"
+Repository = "https://github.com/DivyanshuCSE-14/nouse23"
