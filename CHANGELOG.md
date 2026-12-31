@@ -1,9 +1,12 @@
 # Changelog
 
+## 1.1.0 - 2026-12-31
+
+- Added 11 advanced data structures (`CircularBuffer`, `BloomFilter`, `FenwickTree`, `SegmentTree`, `LFUCache`, `BiDict`, `MultiDict`, `OrderedSet`, `Bag`, `SparseTable`, `RingSet`).
+- Added additional sorting, searching, graph, and dynamic programming algorithms.
+- Added `pykit.math.geometry`, `pykit.datetime`, `pykit.color`, and `pykit.units`.
+- Added extra string, collection, functional, validation, and formatting helpers plus unit tests.
+
 ## 1.0.0 - 2026-12-31
 
-- Added 14 core data structures under `pykit.data_structures`.
-- Added sorting, searching, graph, and dynamic programming algorithms under `pykit.algorithms`.
-- Added math, strings, collections, functional, validation, and formatting utilities.
-- Added full unit test suite covering all subpackages.
-- Added documentation under `docs/`.
+- Initial release with core data structures, algorithms, utilities, tests, and docs.
